@@ -1,0 +1,26 @@
+[
+    {
+        "id": "STU-2026-9290",
+        "nama": "Ilham ",
+        "nim": "22222",
+        "angkatan": "2024",
+        "email": "user@laporpak.id",
+        "matkul": "",
+        "gender": "Laki-laki",
+        "status": "Terverifikasi"
+    },
+    {
+        "id": "STU-2026-4844",
+        "nama": "dani",
+        "nim": "222222222",
+        "angkatan": "2018",
+        "email": "admin@laporpak.id",
+        "telp": "089777645454",
+        "tmpt_lahir": "dab",
+        "tgl_lahir": "2026-01-20",
+        "tgl_masuk": "2026-01-29",
+        "matkul": "web",
+        "gender": "Laki-laki",
+        "status": "Aktif"
+    }
+]
